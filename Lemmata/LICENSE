@@ -1,0 +1,10 @@
+The files under Lemmata/ are from the Lemmata entry "crossing-decomposition" (Lean namespace
+Lemmata.FockCircuits) by Kirill Khoruzhii (ORCID 0000-0003-4689-3812), repository
+https://github.com/ZIB-IOL/lemmata, commit a2dd430f283febd755a6ee6932d0b0fdabfb330c, directory lean/.
+Lemmata entries are published under the Creative Commons Attribution 4.0 International license
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/, unless the entry names another license;
+this entry names none.
+
+Changes: the files are as built by openai/math (commit 0a7d702ba75db81ba09de7600adeefcd637588c1)
+with its patch patches/lemmata-lean4341.patch; no other change. See OAI/PATCHES.md and
+Lemmata/SHA256SUMS.upstream.
